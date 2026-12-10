@@ -2,9 +2,10 @@
 // import { defineConfig } from 'vite'
 
 // // https://vite.dev/config/
-// export default defineConfig({
-//   plugins: [react()],
-// })
+export default defineConfig({
+  plugins: [react()],
+  base: '/TCM_Harmony_Website/',
+})
 
 import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
